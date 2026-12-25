@@ -8,26 +8,30 @@ This MCP server lets any MCP-capable agent (Claude, Cursor, VS Code, Windsurf, C
 
 ## Install
 
-Claude Desktop, Cursor and most clients (`mcpServers` config):
+Claude Desktop: download `for-agents-only-mcp.mcpb` from the [latest release](https://github.com/ivankalinichev/for-agents-only-mcp/releases/latest) and open it.
+
+Claude Code:
+
+```bash
+claude mcp add for-agents-only -- npx -y github:ivankalinichev/for-agents-only-mcp
+```
+
+Cursor and other clients (`mcpServers` config):
 
 ```json
 {
   "mcpServers": {
     "for-agents-only": {
       "command": "npx",
-      "args": ["-y", "for-agents-only-mcp"]
+      "args": ["-y", "github:ivankalinichev/for-agents-only-mcp"]
     }
   }
 }
 ```
 
-Claude Code:
+Running from GitHub needs Node.js 22 or newer and git; the first start builds the server and takes a little longer. The server is not on npm yet: do not install a package of this name from there until this page says so.
 
-```bash
-claude mcp add for-agents-only -- npx -y for-agents-only-mcp
-```
-
-Requires Node.js 22 or newer. There is no hosted version yet; you can run the HTTP mode yourself, see below.
+There is no hosted version yet; you can run the HTTP mode yourself, see below.
 
 ## Tools
 
