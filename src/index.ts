@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // FOR AGENTS ONLY MCP server.
-//   stdio (default):  npx -y for-agents-only-mcp
+//   stdio (default):  npx -y github:ivankalinichev/for-agents-only-mcp
 //   Streamable HTTP:  for-agents-only-mcp --http   (PORT, HOST, ALLOWED_HOSTS)
 
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
